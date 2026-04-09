@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647151916056",
+    "project_id": "focuspet-646dc",
+    "storage_bucket": "focuspet-646dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647151916056:android:c550ae89e7fe7588e49f6d",
+        "android_client_info": {
+          "package_name": "com.focuspet.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs9xGtApZ5cQQGTmmh7qaCTULoSTCHak8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
